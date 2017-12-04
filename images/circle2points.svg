@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30" height="30" viewBox="-10 -7 325  325"><g><circle style="fill:none; stroke:#000; stroke-width:20;" cx="150" cy="150" r="145" id="circle"></circle>                          <circle style="fill:#000; stroke:#000; stroke-width:20;" cx="10" cy="150" r="20" id="circle"></circle>\n                          <circle style="fill:#000; stroke:#000; stroke-width:20;" cx="290" cy="150" r="20" id="circle"></circle>	<path style="fill:none;stroke:#000;stroke-width:20;" d="M 28.8,150 271.2,150 300, 150 z" id="triangle"></path></g> </svg>
