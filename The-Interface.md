@@ -1,4 +1,6 @@
 # Interface Features
 
 ...coming soon...
-![Alt text](images/vodata.svg)
+![VOData](https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/vodata.svg?sanitize=true)
+<img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/vodata.svg?sanitize=true">
+
