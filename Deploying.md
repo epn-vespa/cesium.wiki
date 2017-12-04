@@ -20,6 +20,6 @@
 
 6. Start a local nodejs server : `$ npm start`
 
-The interface is then accessible to the page http://localhost:8080/Build/Apps/PlanetaryCesiumViewer/index.html
+The interface is then accessible at the page http://localhost:8080/Build/Apps/PlanetaryCesiumViewer/index.html
 
 6. Or copy the directory `<your-cesium-directory>/Build` on your web server following your host configuration
