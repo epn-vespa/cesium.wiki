@@ -8,14 +8,15 @@ The Tools Widget contains all available analysis tools: one-click on it will ope
 
 ### The coordinate tool
 <a href="https://github.com/epn-vespa/cesium/tree/planetary/Source/Widgets/LngLat/LngLat.js" target="_blank"><img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/latlong.svg?sanitize=true"></a>
-The coordinate tool allows to display longitude and latitude coordinates when mouse is over the planet: one-click on it will open the display, one-click again will close it.
+The coordinate tool allows to display longitude and latitude coordinates when mouse is over the planet: one-left-click on it will open the display, one-left-click again will close it.
 
 ### The grid tool
 <img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/grid.svg?sanitize=true">
-The grid tool is the standard Cesium [ShowGrid](https://github.com/epn-vespa/cesium/tree/planetary/Source/Widgets/ShowGrid) widget. It allows to display a dynamical pixel grid on the planet. one-click on it will display the grid, one-click again will remove it.
+The grid tool is the standard Cesium [ShowGrid](https://github.com/epn-vespa/cesium/tree/planetary/Source/Widgets/ShowGrid) widget. It allows to display a dynamical pixel grid on the planet. One-left-click on it will display the grid, one-left-click again will remove it.
 
 ### The circle/point switch tool
 <a href="https://github.com/epn-vespa/cesium/blob/planetary/Source/Widgets/PointCircleSwitch/PointCircleSwitch.js" target="_blank"><img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/switch.svg?sanitize=true"></a>
+GeoJSON does not define circular entities. 'Point' features can be displayed as circles if they are provided with the 'radius' property (in meters). The circle/point switch tool allows to switch from point to circle representation. Notice that first display is always as point.
 
 ### The draw tool
 <img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/draw.svg?sanitize=true"></a>
