@@ -2,6 +2,11 @@
 The left menu contains all available raster layers distributed by WMS servers selected in the [[configuration file|Widget-Configuration]].
 Cesium library support drag and drop displaying for GeoJSON files: in order to display planetary GeoJSON they must contain coordinate reference system information following the planetary standard described [here](https://www.lpi.usra.edu/meetings/lpsc2006/pdf/1931.pdf).
 
+## The Trash button
+<a href="https://github.com/epn-vespa/cesium/blob/planetary/Source/Widgets/TrashButton/TrashButton.js" target="_blank"><img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/dustbin.svg?sanitize=true"></a>
+The Trash button allows to remove all vector data displayed on the surface planet (remote catalogs, drawn entities, local datasources,...): be careful, vector data are lost if removed via the Trash button.
+In order to just hide them a 'Hide vectorial data' feature is available on the bottom of the left menu. 
+
 ## The Tools Widget
 <a href="https://github.com/epn-vespa/cesium/blob/planetary/Source/Widgets/Tools/Tools.js" target="_blank"><img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/tools.svg?sanitize=true"></a>
 The Tools Widget contains all available analysis tools: one-click on it will open the tools menu, one-click again will close it. 
