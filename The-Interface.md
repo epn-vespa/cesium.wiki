@@ -25,9 +25,12 @@ GeoJSON does not define circular entities. 'Point' features can be displayed as 
 
 ### The draw tool
 <img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/draw.svg?sanitize=true"></a>
+The draw tool provides basic draw functions as in classic GIS applications. One-left-click on it will display the feature menu, detailed below.
 
 #### Draw polylines
 <img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/draw.svg?sanitize=true"></a>
+To draw a polyline click on the 'draw polylines' button.
+Left-clicks on the planet define the polyline nodes. Right-click will allow to undo the last left-click. A middle-click cut the line and close the polyline. The length of each segment is displayed, and the total length of the polyline is computed at the end.  
 
 #### Draw circles
 <img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/circleradius.svg?sanitize=true"></a>
