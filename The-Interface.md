@@ -37,11 +37,18 @@ To draw a polyline click on the 'draw polylines' button.
 Left-clicks on the planet define the polyline nodes. Right-click will allow to undo the last left-click. A middle-click cut the line and close the polyline. The length of each segment is displayed, and the total length of the polyline is computed at the end.  
 
 #### Draw circles
+Three options are available to draw circles.
+
 <img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/circleradius.svg?sanitize=true"></a>
+Center and radius defined: one-left-click on the map defines the center of the circle, distance from center is displayed and a double-left-click will create a circle.
+ 
 <img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/circle2points.svg?sanitize=true"></a>
+Diameter defined: one-left-click on the map defines the diameter starting point, a second one the diameter ending point.
+ 
 <img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/circle3points.svg?sanitize=true"></a>
+Three-point defined: three one-left-clicks define the three points belonging to the circle.
 
-
+Circle entities can be undone with a one-right-click. 
 ## The Virtual Observatory Widget
 <a href="https://github.com/epn-vespa/cesium/blob/planetary/Source/Widgets/VOData/VOData.js" target="_blank"><img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/vodata.svg?sanitize=true"></a>
 
