@@ -2,6 +2,10 @@
 The left menu contains all available raster layers distributed by WMS servers selected in the [[configuration file|Widget-Configuration]].
 Cesium library support drag and drop displaying for GeoJSON files: in order to display planetary GeoJSON they must contain coordinate reference system information following the planetary standard described [here](https://www.lpi.usra.edu/meetings/lpsc2006/pdf/1931.pdf).
 
+## The Save button
+<a href="https://github.com/epn-vespa/cesium/blob/planetary/Source/Widgets/SaveButton/SaveButton.js" target="_blank"><img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/save.svg?sanitize=true"></a>
+The Save button allows to download a geoJSON file containing local datasources and drawn entities. 
+
 ## The Trash button
 <a href="https://github.com/epn-vespa/cesium/blob/planetary/Source/Widgets/TrashButton/TrashButton.js" target="_blank"><img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/dustbin.svg?sanitize=true"></a>
 The Trash button allows to remove all vector data displayed on the surface planet (remote catalogs, drawn entities, local datasources,...): be careful, vector data are lost if removed via the Trash button.
