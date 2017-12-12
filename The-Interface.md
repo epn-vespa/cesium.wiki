@@ -49,6 +49,12 @@ Diameter defined: one-left-click on the map defines the diameter starting point,
 Three-point defined: three one-left-clicks define the three points belonging to the circle.
 
 Circle entities can be undone with a one-right-click. 
+
+#### Draw polygons
+<img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/polygons.svg?sanitize=true"></a>
+To draw a polygon click on the 'draw polygons' button.
+Left-clicks on the planet define the polygon nodes. Right-click will allow to undo the last left-click. A middle-click cut the line and close the polygon. The length of each segment is displayed, and the total length of the polygon is computed at the end.  
+
 ## The Virtual Observatory Widget
 <a href="https://github.com/epn-vespa/cesium/blob/planetary/Source/Widgets/VOData/VOData.js" target="_blank"><img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/vodata.svg?sanitize=true"></a>
 
