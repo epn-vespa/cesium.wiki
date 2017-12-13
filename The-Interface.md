@@ -55,6 +55,14 @@ Circle entities can be undone with a one-right-click.
 To draw a polygon click on the 'draw polygons' button.
 Left-clicks on the planet define the polygon nodes. Right-click will allow to undo the last left-click. A middle-click cut the line and close the polygon. The length of each segment is displayed, and the total length of the polygon is computed at the end.  
 
+### The Edit tool
+<img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/editdraw.svg?sanitize=true"></a>
+The edit tool provides some options to modify available datasources. One-left-click on it will display the feature menu, detailed below.
+
+#### Flag entities
+<img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/flag.svg?sanitize=true"></a>
+Feature classification is an important aspect in mapping activities.
+
 ## The Virtual Observatory Widget
 <a href="https://github.com/epn-vespa/cesium/blob/planetary/Source/Widgets/VOData/VOData.js" target="_blank"><img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/vodata.svg?sanitize=true"></a>
 
