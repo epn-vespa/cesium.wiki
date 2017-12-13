@@ -62,6 +62,7 @@ The edit tool provides some options to modify available datasources. One-left-cl
 #### Flag entities
 <img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/flag.svg?sanitize=true"></a>
 Feature classification is an important aspect in mapping activities.
+When left-clicking on the flag button two panels open: using the color picker panel a list of properties and correspondent values could be defined for subsequent visual classification. The chosen legend is then displayed in the legend panel and could be saved (with the specific extension `.legendjson`) for future use. 
 
 ## The Virtual Observatory Widget
 <a href="https://github.com/epn-vespa/cesium/blob/planetary/Source/Widgets/VOData/VOData.js" target="_blank"><img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/vodata.svg?sanitize=true"></a>
