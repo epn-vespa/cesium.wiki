@@ -65,6 +65,10 @@ Feature classification is an important aspect in mapping activities.
 When left-clicking on the flag button two panels open: using the color picker panel a list of properties and correspondent values could be defined for subsequent visual classification. The chosen legend is then displayed in the legend panel and could be saved (with the specific extension `.legendjson`) for future use. If a `.legendjson` is already available, just drag and drop it in the legend panel to load it.
 Classification is performed picking the chosen color in the legend and left-clicking on the entity to be classified. The result of the classification can be saved and reload later: a flag counter display the number of entities already classified.
 
+#### Move entities
+<img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/editmove.svg?sanitize=true" width="35px"></a>
+Objects in catalogs can be moved using the marker edit feature. Left-click on the button to activate it: then left-click on an object to select it and right-click on the position to replace it. Moved object are flagged with a different color: the catalog can be saved and reload later.
+
 ## The Virtual Observatory Widget
 <a href="https://github.com/epn-vespa/cesium/blob/planetary/Source/Widgets/VOData/VOData.js" target="_blank"><img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/vodata.svg?sanitize=true"></a>
 
