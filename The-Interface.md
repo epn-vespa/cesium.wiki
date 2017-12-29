@@ -4,7 +4,7 @@ Cesium library support drag and drop displaying for GeoJSON files: in order to d
 
 ## The Save button
 <a href="https://github.com/epn-vespa/cesium/blob/planetary/Source/Widgets/SaveButton/SaveButton.js" target="_blank"><img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/save.svg?sanitize=true"></a>
-The Save button allows to download a geoJSON file containing local datasources and drawn entities. 
+The Save button allows to save a geoJSON file containing local datasources and drawn entities. 
 
 ## The Trash button
 <a href="https://github.com/epn-vespa/cesium/blob/planetary/Source/Widgets/TrashButton/TrashButton.js" target="_blank"><img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/dustbin.svg?sanitize=true"></a>
@@ -71,4 +71,5 @@ Objects in catalogs can be moved using the marker edit feature. Left-click on th
 
 ## The Virtual Observatory Widget
 <a href="https://github.com/epn-vespa/cesium/blob/planetary/Source/Widgets/VOData/VOData.js" target="_blank"><img src="https://raw.githubusercontent.com/wiki/epn-vespa/cesium/images/vodata.svg?sanitize=true"></a>
-
+The virtual Observatory Widget allows to select and display vector layers available from VO servers defined in the  [[configuration file|Widget-Configuration]]. One-click on it will open the widget menu, one-click again will close it.
+Be careful: the number of sources comfortably displayable in the interface depends on the memory of your system, a clustered or hierarchic visualization is not yet implemented. Global queries are not recommended at this stage.   
