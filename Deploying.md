@@ -1,6 +1,6 @@
 # How to deploy the Planetary App based on Cesium
 1. Clone the code : 
-`$ git clone git clone https://github.com/epn-vespa/cesium.git <your-cesium-directory>`
+`$ git clone https://github.com/epn-vespa/cesium.git <your-cesium-directory>`
 
 2. Check you are in the planetary branch : 
 
